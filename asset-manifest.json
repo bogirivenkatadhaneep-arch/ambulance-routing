@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ambulance-routing/static/css/main.323d7611.css",
+    "main.js": "/ambulance-routing/static/js/main.9edb1a4c.js",
+    "static/js/453.14a88495.chunk.js": "/ambulance-routing/static/js/453.14a88495.chunk.js",
+    "index.html": "/ambulance-routing/index.html",
+    "main.323d7611.css.map": "/ambulance-routing/static/css/main.323d7611.css.map",
+    "main.9edb1a4c.js.map": "/ambulance-routing/static/js/main.9edb1a4c.js.map",
+    "453.14a88495.chunk.js.map": "/ambulance-routing/static/js/453.14a88495.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.323d7611.css",
+    "static/js/main.9edb1a4c.js"
+  ]
+}
